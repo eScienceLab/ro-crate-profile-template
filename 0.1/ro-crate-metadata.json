@@ -7,9 +7,9 @@
       "name": "Apache License 2.0"
     },
     {
-      "@id": "https://orcid.org/0000-0002-1825-0097",
+      "@id": "https://orcid.org/0000-0002-0035-6475",
       "@type": "Person",
-      "name": "Josiah Carberry"
+      "name": "Eli Chadwick"
     },
     {
       "@id": "https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md",
@@ -116,7 +116,7 @@
       "name": "RO-Crate Profile Template",
       "description": "The aim of this profile is to...",
       "author": {
-        "@id": "https://orcid.org/0000-0002-1825-0097"
+        "@id": "https://orcid.org/0000-0002-0035-6475"
       },
       "keywords": [
         "example",
@@ -157,7 +157,7 @@
           "@id": "#hasExample"
         }
       ],
-      "datePublished": "2026-12-02T13:59:57.6387680Z",
+      "datePublished": "2026-12-02T14:31:56.1907640Z",
       "funder": {
         "@id": "https://example.org/my-project"
       },

@@ -43,7 +43,7 @@ types = [
 # format: Author(orcid="<16 digit ORCID>", name="<name>")
 # do not include the "https://orcid.org/" prefix
 authors = [
-    Author(orcid="0000-0002-1825-0097", name="Josiah Carberry"),
+    Author(orcid="0000-0002-0035-6475", name="Eli Chadwick"),
 ]
 
 # list funding projects or organizations
