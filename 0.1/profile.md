@@ -64,6 +64,7 @@ Some questions to think about:
 Including this table helps people using the profile understand quickly if they have met all of the requirements. Group the requirements by the class that they apply to.
 
 ### Class type `Foo`
+
 | Property | Required | Description |
 | --- | --- | --- |
 | name | MUST | MUST match the name of this entity in Some Other Database |
@@ -71,6 +72,7 @@ Including this table helps people using the profile understand quickly if they h
 
 
 ### Class type `Bar`
+
 | Property | Required | Description |
 | --- | --- | --- |
 | name | MUST | MUST match the name of this entity in Some Other Database |
