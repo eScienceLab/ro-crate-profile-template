@@ -1,0 +1,725 @@
+
+
+<html>
+<head>
+
+
+<script type="application/ld+json"> 
+  {
+  "@context": [
+    "https://w3id.org/ro/crate/1.3/context"
+  ],
+  "@graph": [
+    {
+      "@id": "https://spdx.org/licenses/Apache-2.0",
+      "@type": "CreativeWork",
+      "name": "Apache License 2.0"
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-1825-0097",
+      "@type": "Person",
+      "name": "Josiah Carberry"
+    },
+    {
+      "@id": "https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md",
+      "@type": "File",
+      "name": "RO-Crate Profile Template description (Markdown)",
+      "encodingFormat": "text/markdown"
+    },
+    {
+      "@id": "https://schema.org/CreativeWork",
+      "@type": "DefinedTerm",
+      "name": "CreativeWork"
+    },
+    {
+      "@id": "http://www.w3.org/ns/dx/prof/Profile",
+      "@type": "DefinedTerm",
+      "name": "Profile"
+    },
+    {
+      "@id": "https://example.org/example",
+      "@type": "DefinedTerm",
+      "name": "example"
+    },
+    {
+      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html",
+      "@type": "File",
+      "name": "RO-Crate Profile Template description (HTML)",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json",
+      "@type": "File",
+      "name": "RO-Crate Profile Template Context (JSON-LD)",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json",
+      "@type": "File",
+      "name": "Template example (RO-Crate JSON-LD)",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html",
+      "@type": "File",
+      "name": "Template example (RO-Crate HTML preview)",
+      "encodingFormat": "text/html"
+    },
+    {
+      "@id": "#hasSpecification",
+      "@type": "ResourceDescriptor",
+      "hasRole": {
+        "@id": "http://www.w3.org/ns/dx/prof/role/specification"
+      },
+      "hasArtifact": [
+        {
+          "@id": "https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md"
+        },
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html"
+        },
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json"
+        }
+      ]
+    },
+    {
+      "@id": "#hasExample",
+      "@type": "ResourceDescriptor",
+      "hasRole": {
+        "@id": "http://www.w3.org/ns/dx/prof/role/example"
+      },
+      "hasArtifact": [
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json"
+        },
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html"
+        }
+      ]
+    },
+    {
+      "@id": "https://european-union.europa.eu/",
+      "@type": "Organization",
+      "name": "European Union",
+      "url": "https://european-union.europa.eu/"
+    },
+    {
+      "@id": "https://example.org/my-project",
+      "@type": "Organization",
+      "name": "My Project",
+      "url": "https://example.org/my-project",
+      "funder": {
+        "@id": "https://european-union.europa.eu/"
+      }
+    },
+    {
+      "@id": "https://example.org/my-profile/0.1",
+      "@type": [
+        "Dataset",
+        "Profile"
+      ],
+      "license": {
+        "@id": "https://spdx.org/licenses/Apache-2.0"
+      },
+      "name": "RO-Crate Profile Template",
+      "description": "The aim of this profile is to...",
+      "author": {
+        "@id": "https://orcid.org/0000-0002-1825-0097"
+      },
+      "keywords": [
+        "example",
+        "template"
+      ],
+      "version": "0.1",
+      "hasPart": [
+        {
+          "@id": "https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md"
+        },
+        {
+          "@id": "https://schema.org/CreativeWork"
+        },
+        {
+          "@id": "http://www.w3.org/ns/dx/prof/Profile"
+        },
+        {
+          "@id": "https://example.org/example"
+        },
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html"
+        },
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json"
+        },
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json"
+        },
+        {
+          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html"
+        }
+      ],
+      "hasResource": [
+        {
+          "@id": "#hasSpecification"
+        },
+        {
+          "@id": "#hasExample"
+        }
+      ],
+      "datePublished": "2026-12-02T13:59:57.6387680Z",
+      "funder": {
+        "@id": "https://example.org/my-project"
+      },
+      "isProfileOf": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      }
+    },
+    {
+      "@id": "https://spdx.org/licenses/CC0-1.0",
+      "@type": "CreativeWork",
+      "name": "Creative Commons Zero v1.0 Universal"
+    },
+    {
+      "@id": "ro-crate-metadata.json",
+      "@type": "CreativeWork",
+      "about": {
+        "@id": "https://example.org/my-profile/0.1"
+      },
+      "license": {
+        "@id": "https://spdx.org/licenses/CC0-1.0"
+      },
+      "conformsTo": {
+        "@id": "https://w3id.org/ro/crate/1.3"
+      }
+    }
+  ]
+}
+</script>
+
+    
+<!-- script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script -->
+<script src="https://unpkg.com/ro-crate-html@0.1/dist/ro-crate-dynamic.min.js"></script>
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<meta charset='utf-8'/>
+<style>
+
+table.table {
+  padding-bottom: 300px;
+}
+</style>
+</head>
+
+
+<body>
+
+  <nav class="navbar">
+
+    <ul class="nav navbar-nav" >
+        <li ><a href="#"><span class="glyphicon glyphicon-home dataset_name">&nbsp;RO-Crate Profile Template</span></a></li>
+    </ul>
+
+  </nav>
+<div class="container">
+<div class="jumbotron">
+<h4 class="citation"></h4>
+<h3 class="item_name">RO-Crate Profile Template</h3>
+
+
+<a href="./ro-crate-metadata.json">⬇️🏷️ Download all the metadata for <span class='name'>RO-Crate Profile Template</span> in JSON-LD format</a>
+
+
+<div id="check"></div>
+
+
+</div>
+
+
+
+<div id="summary">
+<div class='all-meta'>
+            <div>
+                <h3><a href="https://example.org/my-profile/0.1">Go to: </a> RO-Crate Profile Template</h3>
+                
+                
+                
+                
+        <div id="https://example.org/my-profile/0.1">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://example.org/my-profile/0.1">https://example.org/my-profile/0.1</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>RO-Crate Profile Template</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><ul>
+                        <li><span>Dataset</span></li>
+                        
+                        <li><span>Profile</span></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">description<span>&nbsp;</span><a href="http://schema.org/description">[?]</a></th>
+            <td style='text-align:left'><span>The aim of this profile is to...</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">funder<span>&nbsp;</span><a href="http://schema.org/funder">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-project">My Project</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">datePublished<span>&nbsp;</span><a href="http://schema.org/datePublished">[?]</a></th>
+            <td style='text-align:left'><span>2026-12-02T13:59:57.6387680Z</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">author<span>&nbsp;</span><a href="http://schema.org/author">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//orcid.org/0000-0002-1825-0097">Josiah Carberry</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">license<span>&nbsp;</span><a href="http://schema.org/license">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//spdx.org/licenses/Apache-2.0">Apache License 2.0</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">keywords<span>&nbsp;</span><a href="http://schema.org/keywords">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><span>example</span></li>
+                        
+                        <li><span>template</span></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">version<span>&nbsp;</span><a href="http://schema.org/version">[?]</a></th>
+            <td style='text-align:left'><span>0.1</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#https%3A//github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md">RO-Crate Profile Template description (Markdown)</a></li>
+                        
+                        <li><a href="#https%3A//schema.org/CreativeWork">CreativeWork</a></li>
+                        
+                        <li><a href="#http%3A//www.w3.org/ns/dx/prof/Profile">Profile</a></li>
+                        
+                        <li><a href="#https%3A//example.org/example">example</a></li>
+                        
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html">RO-Crate Profile Template description (HTML)</a></li>
+                        
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json">RO-Crate Profile Template Context (JSON-LD)</a></li>
+                        
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json">Template example (RO-Crate JSON-LD)</a></li>
+                        
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html">Template example (RO-Crate HTML preview)</a></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasResource<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasResource">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#%23hasSpecification">#hasSpecification</a></li>
+                        
+                        <li><a href="#%23hasExample">#hasExample</a></li>
+                        </ul></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">isProfileOf<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/isProfileOf">[?]</a></th>
+            <td style='text-align:left'><a href="https://w3id.org/ro/crate/1.3">https://w3id.org/ro/crate/1.3</a></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">about<span>&nbsp;</span><a href="http://schema.org/about">[?]</a></th>
+            <td style='text-align:left'><a href="#ro-crate-metadata.json">ro-crate-metadata.json</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://example.org/my-project">Go to: </a> My Project</h3>
+                
+                
+                
+                
+        <div id="https://example.org/my-project">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://example.org/my-project">https://example.org/my-project</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>My Project</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>Organization</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">funder<span>&nbsp;</span><a href="http://schema.org/funder">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//european-union.europa.eu/">European Union</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">url<span>&nbsp;</span><a href="http://schema.org/url">[?]</a></th>
+            <td style='text-align:left'><a href="https://example.org/my-project">https://example.org/my-project</a></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">funder<span>&nbsp;</span><a href="http://schema.org/funder">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://orcid.org/0000-0002-1825-0097">Go to: </a> Josiah Carberry</h3>
+                
+                
+                
+                
+        <div id="https://orcid.org/0000-0002-1825-0097">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://orcid.org/0000-0002-1825-0097">https://orcid.org/0000-0002-1825-0097</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Josiah Carberry</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>Person</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">author<span>&nbsp;</span><a href="http://schema.org/author">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://spdx.org/licenses/Apache-2.0">Go to: </a> Apache License 2.0</h3>
+                
+                
+                
+                
+        <div id="https://spdx.org/licenses/Apache-2.0">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://spdx.org/licenses/Apache-2.0">https://spdx.org/licenses/Apache-2.0</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Apache License 2.0</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>CreativeWork</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">license<span>&nbsp;</span><a href="http://schema.org/license">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md">Go to: </a> RO-Crate Profile Template description (Markdown)</h3>
+                
+                
+                
+                
+        <div id="https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md">https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>RO-Crate Profile Template description (Markdown)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>text/markdown</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasSpecification">#hasSpecification</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://schema.org/CreativeWork">Go to: </a> CreativeWork</h3>
+                
+                
+                
+                
+        <div id="https://schema.org/CreativeWork">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://schema.org/CreativeWork">https://schema.org/CreativeWork</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>CreativeWork</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="http://www.w3.org/ns/dx/prof/Profile">Go to: </a> Profile</h3>
+                
+                
+                
+                
+        <div id="http://www.w3.org/ns/dx/prof/Profile">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="http://www.w3.org/ns/dx/prof/Profile">http://www.w3.org/ns/dx/prof/Profile</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Profile</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://example.org/example">Go to: </a> example</h3>
+                
+                
+                
+                
+        <div id="https://example.org/example">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://example.org/example">https://example.org/example</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>example</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>DefinedTerm</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html">Go to: </a> RO-Crate Profile Template description (HTML)</h3>
+                
+                <iframe src='https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html' width='100%' height='500'></iframe>
+                
+                
+        <div id="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html">https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>RO-Crate Profile Template description (HTML)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>text/html</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasSpecification">#hasSpecification</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json">Go to: </a> RO-Crate Profile Template Context (JSON-LD)</h3>
+                
+                
+                
+                
+        <div id="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json">https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>RO-Crate Profile Template Context (JSON-LD)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>application/ld+json</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasSpecification">#hasSpecification</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json">Go to: </a> Template example (RO-Crate JSON-LD)</h3>
+                
+                
+                
+                
+        <div id="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json">https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Template example (RO-Crate JSON-LD)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>application/ld+json</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasExample">#hasExample</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html">Go to: </a> Template example (RO-Crate HTML preview)</h3>
+                
+                <iframe src='https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html' width='100%' height='500'></iframe>
+                
+                
+        <div id="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><a href="https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html">https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">name<span>&nbsp;</span><a href="http://schema.org/name">[?]</a></th>
+            <td style='text-align:left'><span>Template example (RO-Crate HTML preview)</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>File</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">encodingFormat<span>&nbsp;</span><a href="http://schema.org/encodingFormat">[?]</a></th>
+            <td style='text-align:left'><span>text/html</span></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><a href="#%23hasExample">#hasExample</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasPart<span>&nbsp;</span><a href="http://schema.org/hasPart">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3> #hasSpecification</h3>
+                
+                
+                
+                
+        <div id="#hasSpecification">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><span>#hasSpecification</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>ResourceDescriptor</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasRole<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasRole">[?]</a></th>
+            <td style='text-align:left'><a href="http://www.w3.org/ns/dx/prof/role/specification">http://www.w3.org/ns/dx/prof/role/specification</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#https%3A//github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md">RO-Crate Profile Template description (Markdown)</a></li>
+                        
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html">RO-Crate Profile Template description (HTML)</a></li>
+                        
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json">RO-Crate Profile Template Context (JSON-LD)</a></li>
+                        </ul></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasResource<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasResource">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/>
+            <div>
+                <h3> #hasExample</h3>
+                
+                
+                
+                
+        <div id="#hasExample">
+            
+            <table class="table metadata table-striped" >
+                <tbody><tr>
+            <th style="text-align:left;" class="prop">@id</th>
+            <td style='text-align:left'><span>#hasExample</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">@type</th>
+            <td style='text-align:left'><span>ResourceDescriptor</span></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasRole<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasRole">[?]</a></th>
+            <td style='text-align:left'><a href="http://www.w3.org/ns/dx/prof/role/example">http://www.w3.org/ns/dx/prof/role/example</a></td>
+            </tr><tr>
+            <th style="text-align:left;" class="prop">hasArtifact<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasArtifact">[?]</a></th>
+            <td style='text-align:left'><ul>
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json">Template example (RO-Crate JSON-LD)</a></li>
+                        
+                        <li><a href="#https%3A//esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html">Template example (RO-Crate HTML preview)</a></li>
+                        </ul></td>
+            </tr><tr><th colspan="2" style="text-align:center">Items that reference this one</th><tr><tr>
+            <th style="text-align:left;" class="prop">hasResource<span>&nbsp;</span><a href="http://www.w3.org/ns/dx/prof/hasResource">[?]</a></th>
+            <td style='text-align:left'><a href="#https%3A//example.org/my-profile/0.1">RO-Crate Profile Template</a></td>
+            </tr></tbody>
+            </table>
+        </div>
+            </div>
+        <hr/><br/><br/><hr/><br/><br/></div>
+</div>
+
+
+
+
+
+</body>
+</html>
