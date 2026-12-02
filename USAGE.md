@@ -2,10 +2,10 @@
 
 ## Setup
 
-1. Clone the template repo.
+1. Click the "Use this template" button to create a new repo using the template (see [GitHub: Creating a repository from a template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)).
 2. Update [README.md](README.md) with general information about your profile.
 3. Update [_config.yml](_config.yml) with title and description for your profile.
-4. Enable GitHub Pages to deploy a website for your profile.
+4. Your profile will be automatically deployed to GitHub Pages on every commit through the included CI workflow [`.github/workflows/jekyll-gh-pages.yml`](`.github/workflows/jekyll-gh-pages.yml`).
 
 ## Writing the profile
 
