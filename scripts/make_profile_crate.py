@@ -1,8 +1,3 @@
-import json
-import subprocess
-from subprocess import CalledProcessError
-import traceback
-
 from rocratepcc import (
     Author,
     Example,
@@ -16,7 +11,7 @@ from rocratepcc import (
 from rocratepcc.py.main import Organization
 from arctrl.rocrate import LDNode
 
-from utils import load_types_from_context_file, validate_crate
+from utils import load_types_from_context_file, make_crate_preview, validate_crate
 
 #######################################
 # PROFILE METADATA                    #
@@ -195,10 +190,4 @@ validate_crate(profile_dir)
 
 print("Writing HTML preview...")
 
-try:
-    subprocess.run(["rochtml", f"{profile_dir}/ro-crate-metadata.json"], check=True)
-except CalledProcessError as e:
-    traceback.print_exception(e)
-    print(
-        "Could not generate HTML preview. Ensure you have the rochtml command installed (`npm install -g ro-crate-html`)."
-    )
+make_crate_preview(profile_dir)

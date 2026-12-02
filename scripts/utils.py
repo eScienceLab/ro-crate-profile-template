@@ -1,7 +1,10 @@
 # Helper functions for Profile Crate creation
 import json
-from rocratepcc import UsedType
+import subprocess
+from subprocess import CalledProcessError
+import traceback
 
+from rocratepcc import UsedType
 from rocrate_validator import services, models
 
 ####################
@@ -16,6 +19,16 @@ def load_types_from_context_file(context_file: str) -> list[UsedType]:
         if not context:
             raise ValueError('no "@context" found in input file')
         return [UsedType(iri=iri, name=key) for key, iri in context.items()]
+
+
+def make_crate_preview(profile_dir: str):
+    try:
+        subprocess.run(["rochtml", f"{profile_dir}/ro-crate-metadata.json"], check=True)
+    except CalledProcessError as e:
+        traceback.print_exception(e)
+        print(
+            "Could not generate HTML preview. Ensure you have the rochtml command installed (`npm install -g ro-crate-html`)."
+        )
 
 
 #####################
