@@ -107,17 +107,17 @@ license_metadata = License(
 specifications = [
     TextualResource(
         name="RO-Crate Profile Template description (Markdown)",
-        file_path=f"https://github.com/eScienceLab/bge-ro-crate-profile/tree/{version_tag}/{version}/bge-profile.md",
+        file_path=f"https://github.com/eScienceLab/ro-crate-profile-template/tree/{version_tag}/{version}/profile.md",
         encoding_format="text/markdown",
     ),
     TextualResource(
         name="RO-Crate Profile Template description (HTML)",
-        file_path=f"https://esciencelab.org.uk/bge-ro-crate-profile/{version}/bge-profile.html",
+        file_path=f"https://esciencelab.org.uk/ro-crate-profile-template/{version}/profile.html",
         encoding_format="text/html",
     ),
     TextualResource(
         name="RO-Crate Profile Template Context (JSON-LD)",
-        file_path=f"https://esciencelab.org.uk/bge-ro-crate-profile/{version}/context.json",
+        file_path=f"https://esciencelab.org.uk/ro-crate-profile-template/{version}/context.json",
         encoding_format="application/ld+json",
     ),
 ]
@@ -127,12 +127,12 @@ specifications = [
 example = [
     TextualResource(
         name="Template example (RO-Crate JSON-LD)",
-        file_path=f"https://esciencelab.org.uk/bge-ro-crate-profile/{version}/example-bge-crate-genome/ro-crate-metadata.json",
+        file_path=f"https://esciencelab.org.uk/ro-crate-profile-template/{version}/example/ro-crate-metadata.json",
         encoding_format="application/ld+json",
     ),
     TextualResource(
         name="Template example (RO-Crate HTML preview)",
-        file_path=f"https://esciencelab.org.uk/bge-ro-crate-profile/{version}/example-bge-crate-genome/ro-crate-preview.html",
+        file_path=f"https://esciencelab.org.uk/ro-crate-profile-template/{version}/example/ro-crate-preview.html",
         encoding_format="text/html",
     ),
 ]

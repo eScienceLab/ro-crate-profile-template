@@ -12,7 +12,7 @@
       "name": "Eli Chadwick"
     },
     {
-      "@id": "https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md",
+      "@id": "https://github.com/eScienceLab/ro-crate-profile-template/tree/0.1/0.1/profile.md",
       "@type": "File",
       "name": "RO-Crate Profile Template description (Markdown)",
       "encodingFormat": "text/markdown"
@@ -33,25 +33,25 @@
       "name": "example"
     },
     {
-      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html",
+      "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/profile.html",
       "@type": "File",
       "name": "RO-Crate Profile Template description (HTML)",
       "encodingFormat": "text/html"
     },
     {
-      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json",
+      "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/context.json",
       "@type": "File",
       "name": "RO-Crate Profile Template Context (JSON-LD)",
       "encodingFormat": "application/ld+json"
     },
     {
-      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json",
+      "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/example/ro-crate-metadata.json",
       "@type": "File",
       "name": "Template example (RO-Crate JSON-LD)",
       "encodingFormat": "application/ld+json"
     },
     {
-      "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html",
+      "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/example/ro-crate-preview.html",
       "@type": "File",
       "name": "Template example (RO-Crate HTML preview)",
       "encodingFormat": "text/html"
@@ -64,13 +64,13 @@
       },
       "hasArtifact": [
         {
-          "@id": "https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md"
+          "@id": "https://github.com/eScienceLab/ro-crate-profile-template/tree/0.1/0.1/profile.md"
         },
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/profile.html"
         },
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/context.json"
         }
       ]
     },
@@ -82,10 +82,10 @@
       },
       "hasArtifact": [
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/example/ro-crate-metadata.json"
         },
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/example/ro-crate-preview.html"
         }
       ]
     },
@@ -125,7 +125,7 @@
       "version": "0.1",
       "hasPart": [
         {
-          "@id": "https://github.com/eScienceLab/bge-ro-crate-profile/tree/0.1/0.1/bge-profile.md"
+          "@id": "https://github.com/eScienceLab/ro-crate-profile-template/tree/0.1/0.1/profile.md"
         },
         {
           "@id": "https://schema.org/CreativeWork"
@@ -137,16 +137,16 @@
           "@id": "https://example.org/example"
         },
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/bge-profile.html"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/profile.html"
         },
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/context.json"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/context.json"
         },
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-metadata.json"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/example/ro-crate-metadata.json"
         },
         {
-          "@id": "https://esciencelab.org.uk/bge-ro-crate-profile/0.1/example-bge-crate-genome/ro-crate-preview.html"
+          "@id": "https://esciencelab.org.uk/ro-crate-profile-template/0.1/example/ro-crate-preview.html"
         }
       ],
       "hasResource": [
@@ -157,7 +157,7 @@
           "@id": "#hasExample"
         }
       ],
-      "datePublished": "2026-12-02T14:31:56.1907640Z",
+      "datePublished": "2026-12-02T14:35:45.9351140Z",
       "funder": {
         "@id": "https://example.org/my-project"
       },
